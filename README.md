@@ -1,6 +1,6 @@
 I explore medical IT, digital forensics, and healthcare systems to solve real-world problems through field research and technology.
 
-[Portfolio PDF](#) · [LinkedIn](#) · [schmedicalit24@gmail.com](jyghg2050@sch.ac.kr)
+[Portfolio PDF](GitHub CV_(./schmedicalit24-star).pdf) · [LinkedIn](#) · [schmedicalit24@gmail.com](jyghg2050@sch.ac.kr)
 
 | Project / Experience | Problem found | Solution and result |
 | :--- | :--- | :--- |
